@@ -1,6 +1,6 @@
 # Pip: Derin Kazı – Gizlilik Politikası / Privacy Policy
 
-Son güncelleme / Last updated: 25.11.2026
+Son güncelleme / Last updated: 19.12.2026
 
 ## Türkçe
 
@@ -10,7 +10,7 @@ Bu politika, Hamza Pekdoğan tarafından yayınlanan "Pip: Derin Kazı" mobil oy
 
 **Reklamlar (Google AdMob).** Oyunda isteğe bağlı ödüllü video reklamlar vardır (öldükten sonra devam etmek veya ipucu açmak için). Reklamlar Google AdMob tarafından sunulur. AdMob reklam göstermek, ölçmek ve kötüye kullanımı önlemek için cihazınızdan şunları toplayabilir:
 
-• Reklam kimliği (Android Reklam Kimliği / Apple IDFA) ve diğer cihaz tanımlayıcıları
+• Android'de reklam kimliği; her iki platformda diğer cihaz tanımlayıcıları (iOS'ta Apple reklam kimliği IDFA kullanılmaz)
 
 • IP adresi ve buna dayalı yaklaşık konum
 
@@ -20,7 +20,9 @@ Bu politika, Hamza Pekdoğan tarafından yayınlanan "Pip: Derin Kazı" mobil oy
 
 Bu veriler Google tarafından işlenir: https://policies.google.com/technologies/partner-sites ve https://policies.google.com/privacy
 
-Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki kullanıcılardan kişiselleştirilmiş reklam için Google'ın onay ekranıyla izin istenir; bu izin ana menüdeki "Gizlilik ayarları" düğmesinden değiştirilebilir. Reklam kimliğinizi cihaz ayarlarından sıfırlayabilir veya kişiselleştirilmiş reklamları kapatabilirsiniz.
+**iOS (iPhone ve iPad).** iOS sürümü sizi takip etmez: yalnızca kişiselleştirilmemiş reklam istenir ve takip izni sorulmaz.
+
+**Android.** Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki kullanıcılardan kişiselleştirilmiş reklam için Google'ın onay ekranıyla izin istenir; bu izin ana menüdeki "Gizlilik ayarları" düğmesinden değiştirilebilir. Reklam kimliğinizi cihaz ayarlarından sıfırlayabilir veya kişiselleştirilmiş reklamları kapatabilirsiniz.
 
 **Çocuklar.** Oyun 13 yaş altındaki çocuklara yönelik değildir ve bilerek 13 yaş altındaki çocuklardan kişisel veri toplamayız.
 
@@ -40,7 +42,7 @@ This policy explains how "Pip: Derin Kazı" (the Game), published by Hamza Pekdo
 
 **Advertising (Google AdMob).** The Game shows optional rewarded video ads (to continue after losing or to unlock a hint). Ads are served by Google AdMob, which may collect the following from your device to serve and measure ads and to prevent fraud:
 
-• Advertising ID (Android Advertising ID / Apple IDFA) and other device identifiers
+• The advertising ID on Android; other device identifiers on both platforms (the Apple advertising identifier, IDFA, is not used on iOS)
 
 • IP address and approximate location derived from it
 
@@ -50,7 +52,9 @@ This policy explains how "Pip: Derin Kazı" (the Game), published by Hamza Pekdo
 
 This data is processed by Google: https://policies.google.com/technologies/partner-sites and https://policies.google.com/privacy
 
-Users in the European Economic Area, the UK and Switzerland are asked for consent to personalized ads through Google's consent form, and can change that choice with the "Gizlilik ayarları" (Privacy settings) button in the main menu. You can reset your advertising ID or opt out of personalized ads in your device settings.
+**iOS (iPhone and iPad).** The iOS version does not track you: it requests only non-personalized ads and does not ask for tracking permission.
+
+**Android.** Users in the European Economic Area, the UK and Switzerland are asked for consent to personalized ads through Google's consent form, and can change that choice with the "Gizlilik ayarları" (Privacy settings) button in the main menu. You can reset your advertising ID or opt out of personalized ads in your device settings.
 
 **Children.** The Game is not directed at children under 13, and we do not knowingly collect personal data from children under 13.
 
